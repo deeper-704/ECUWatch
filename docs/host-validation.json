@@ -1,0 +1,110 @@
+{
+  "runtime": "Host simulation",
+  "transport": "Unix socket pairs",
+  "test_client_platform": "Darwin/arm64",
+  "dashboard_disconnected_seconds": 300.01,
+  "fault_events_during_idle": 3,
+  "idle_events_window_complete": true,
+  "one_busy_host_process_2s": {
+    "engine": {
+      "samples": 41,
+      "deadline_misses": 0
+    },
+    "brake": {
+      "samples": 102,
+      "deadline_misses": 0
+    },
+    "battery": {
+      "samples": 20,
+      "deadline_misses": 0
+    },
+    "steering": {
+      "samples": 102,
+      "deadline_misses": 0
+    }
+  },
+  "telemetry": {
+    "engine": {
+      "samples_in_window": 240,
+      "rtt_p95_ms": 0.062,
+      "rtt_p99_ms": 0.067,
+      "deadline_misses_during_idle": 0
+    },
+    "brake": {
+      "samples_in_window": 240,
+      "rtt_p95_ms": 0.064,
+      "rtt_p99_ms": 0.089,
+      "deadline_misses_during_idle": 1
+    },
+    "battery": {
+      "samples_in_window": 240,
+      "rtt_p95_ms": 0.064,
+      "rtt_p99_ms": 0.086,
+      "deadline_misses_during_idle": 0
+    },
+    "steering": {
+      "samples_in_window": 240,
+      "rtt_p95_ms": 0.066,
+      "rtt_p99_ms": 0.095,
+      "deadline_misses_during_idle": 2
+    }
+  },
+  "reports": [
+    {
+      "ecu": "engine",
+      "action": "crash",
+      "detection_ms": 114.454,
+      "recovery_ms": 107.878,
+      "reset": true,
+      "complete": true
+    },
+    {
+      "ecu": "brake",
+      "action": "delay",
+      "detection_ms": 101.174,
+      "recovery_ms": 92.879,
+      "reset": true,
+      "complete": true
+    },
+    {
+      "ecu": "battery",
+      "action": "anomaly",
+      "detection_ms": 136.014,
+      "recovery_ms": 394.904,
+      "reset": true,
+      "complete": true
+    },
+    {
+      "ecu": "steering",
+      "action": "loss",
+      "detection_ms": 80.523,
+      "recovery_ms": 77.369,
+      "reset": true,
+      "complete": true
+    },
+    {
+      "ecu": "brake",
+      "action": "freeze",
+      "detection_ms": 59.214,
+      "recovery_ms": 65.035,
+      "reset": true,
+      "complete": true
+    },
+    {
+      "ecu": "engine",
+      "action": "crash",
+      "detection_ms": 144.228,
+      "recovery_ms": 105.029,
+      "reset": true,
+      "complete": true
+    },
+    {
+      "ecu": "battery",
+      "action": "anomaly",
+      "detection_ms": 124.855,
+      "recovery_ms": 377.745,
+      "reset": true,
+      "complete": true
+    }
+  ]
+}
